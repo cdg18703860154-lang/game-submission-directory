@@ -1,6 +1,8 @@
 ﻿编号,来源清单,难度,渠道,网址域名,用途,入口类型,官方入口或参考,适合的游戏或内容,费用,账号与验证,徽章与回链,嵌入与分发,投稿要求与注意事项,公开规则依据
 CH002,原始清单,1,Alldle,alldle.net,创作者收录,投稿或发布入口,https://www.alldle.net/submit,免费免登录的原创每日或值得反复游玩的网页谜题,免费,无需账号,无强制要求,可选嵌入，无法嵌入时直达原站,普通推荐只填名称、试玩网址。编辑试玩。创作者后台另有账户管理入口,https://www.alldle.net/submit
 EXT-WV,实投补充,1,Wordleverse,wordleverse.net,网页游戏目录,投稿或发布入口,https://wordleverse.net/submit,每日或不限次文字、地理、体育、逻辑及其他网页谜题；支持游戏合集分类,免费,无需账号,未见要求,原站试玩链接,游戏标题及试玩链接必填，给出准确标签和简述。公开署名及账号创建可选，人工评审,https://wordleverse.net/submit
+EXT-GDH,目录补充,1,GamesDataHub,gamesdatahub.com,网页游戏目录,投稿或发布入口,https://gamesdatahub.com/submit/,每日更新或可反复游玩、主模式免费、免下载免登录的浏览器游戏,免费,无需账号，也不要求邮箱,未见要求,出版方限制嵌入时链接原站,公开 HTTPS 游戏链接和名称必填。可标明自己是否为制作者，公司名可选。编辑人工试玩。已经收录的链接会返回原页面。站方限制重复提交，请保留参考编号。,https://gamesdatahub.com/editorial-policy/
+EXT-BDG,目录补充,1,Best Daily Games,bestdailygames.org,网页游戏目录,投稿或发布入口,https://bestdailygames.org/submit,优先收录按日程更新的免费浏览器谜题，也收录每周谜题和可反复游玩的游戏,免费,玩家推荐无需账号；创作者投稿需联系邮箱，无需注册,未见要求,获批页面提供指向创作者试玩页的 Play 链接,玩家推荐填写游戏名和可玩链接。创作者在 https://bestdailygames.org/creators 提交 HTTPS 试玩链接、名称和联系邮箱，简介与更新节奏可选。编辑试玩后决定是否收录。,https://bestdailygames.org/creators
 CH033,原始清单,1,Dailies.world,dailies.world,目录内 Suggest a Game,投稿或发布入口,https://www.dailies.world/suggest,可附玩法成绩分享的每日游戏,普通推荐免费,无需账号,未见要求,未见要求,填游戏名、可玩网址；成绩分享文字和联系邮箱可选。如实选择是否为制作者,https://www.dailies.world/suggest
 CH016,原始清单,1,Playlin,playlin.io,创作者投稿,投稿或发布入口,https://playlin.io/submit/,玩家每天同题的免费免登录网页游戏,普通投稿免费,无需账号,未见要求,原站试玩链接,名称、官方试玩网址和联系邮箱；可选署名。编辑亲自试玩，多个自有游戏可在同一表单列出,https://playlin.io/curation/
 CH010,原始清单,1,DleGamesHub,dlegameshub.com,日更游戏推荐,投稿或发布入口,https://dlegameshub.com/submit/,玩家共享同一日题、无需注册的免费浏览器谜题,免费,无需账号,无强制要求,可选嵌入，无法嵌入时直达原站,游戏名、网址和短描述；邮箱或 Discord 可选。站方人工体验,https://dlegameshub.com/submit/

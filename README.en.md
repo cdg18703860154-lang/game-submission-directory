@@ -4,7 +4,7 @@
 
 Find places to submit web games, daily puzzles and independent games. Each entry covers the official submission page or reference, eligible games, costs, account or verification requirements, badges or backlinks, and embedding or distribution terms.
 
-Catalog updated 2026-12-08. It includes 416 original entries, 45 expanded references and one additional verified channel, Wordleverse.
+Catalog updated 2026-12-16. It includes 416 original entries, 45 expanded references and 3 additional checked public-submission channels: Wordleverse, GamesDataHub and Best Daily Games.
 
 [View the English CSV](channels.en.csv) · [Download the English CSV](https://raw.githubusercontent.com/webgamelove/game-submission-directory/main/channels.en.csv) · [Start with public forms](#level-1) · [Browse the appendix](#level-7)
 
@@ -12,7 +12,7 @@ The tiers follow submission effort, informed by work on Hungerillion across publ
 
 Corrections are welcome. Please include the official page, the rule you found and the date you checked it.
 
-- [Public forms and recommendations](#level-1) · 23 entries
+- [Public forms and recommendations](#level-1) · 25 entries
 - [Email verification or standard account](#level-2) · 25 entries
 - [Editorial review or materials to prepare](#level-3) · 72 entries
 - [Additional requirements](#level-4) · 60 entries
@@ -29,6 +29,8 @@ Start with forms that do not require a submission account. Some ask for a contac
 |---|---|---|---|---|---|---|---|---|
 | CH002 | Alldle | [Submission or publishing entry](<https://www.alldle.net/submit>) | Original daily or replayable browser puzzles that are free and require no account | Free | No account required | No mandatory requirement | Embedding is optional; games that cannot be embedded link to the original site | The general recommendation form asks only for a title and playable URL. Editors play-test submissions. A separate dashboard is available for creator accounts. |
 | EXT-WV | Wordleverse | [Submission or publishing entry](<https://wordleverse.net/submit>) | Daily or unlimited word, geography, sports, logic and other browser puzzles; collections are supported | Free | No account required | No requirement observed | Link to the original playable game | A title and playable URL are required. Add accurate tags and a short description. Public credit and account creation are optional, and submissions are reviewed manually. |
+| EXT-GDH | GamesDataHub | [Submission or publishing entry](<https://gamesdatahub.com/submit/>) | Free browser games that refresh on a schedule or can be replayed, with no download or account required to start | Free | No account or email required | No requirement observed | Games the publisher does not allow to be embedded link to the original site | A public HTTPS link and the game name are required. Saying you made the game and adding a company name are optional. Editors play-test each new game. An already listed link returns its existing page. The site limits repeat submissions, so keep the reference ID. [Policy](<https://gamesdatahub.com/editorial-policy/>) |
+| EXT-BDG | Best Daily Games | [Submission or publishing entry](<https://bestdailygames.org/submit>) | Scheduled free browser puzzles are preferred; weekly puzzles and replayable games are listed too | Free | Player suggestions need no account. Creator submissions need a contact email and do not require registration | No requirement observed | Approved pages include a Play link to the creator's playable page | Player suggestions need a game name and playable URL. Creators use the [creator form](<https://bestdailygames.org/creators>) to submit an HTTPS play link, name and contact email. A short description and schedule are optional. Editors play the game before listing it. |
 | CH033 | Dailies.world | [Submission or publishing entry](<https://www.dailies.world/suggest>) | Daily games with optional gameplay results to share | Free standard recommendations | No account required | No requirement observed | No requirement observed | Provide the title and playable URL. A score-sharing example and contact email are optional. Indicate accurately whether you created the game. |
 | CH016 | Playlin | [Submission or publishing entry](<https://playlin.io/submit/>) | Free browser games with the same daily challenge for everyone and no login | Free standard submissions | No account required | No requirement observed | Link to the original playable game | Provide the name, official play URL, and contact email. Creator credit is optional. Editors playtest each game, and you can submit multiple games you own on the same form. [Policy](<https://playlin.io/curation/>) |
 | CH010 | DleGamesHub | [Submission or publishing entry](<https://dlegameshub.com/submit/>) | Free browser puzzles with the same daily challenge for everyone and no registration | Free | No account required | No mandatory requirement | Embedding is optional; games that cannot be embedded link to the original site | Provide a game title, URL, and short description. Email and Discord are optional. A reviewer plays the game. |
